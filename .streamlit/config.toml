@@ -1,0 +1,9 @@
+[server]
+enableStaticServing = true
+
+[[theme.fontFaces]]
+family = "montserrat"
+url = "app/static/MontserratAlternates_wght.ttf" 
+
+[theme]
+font = "montserrat"

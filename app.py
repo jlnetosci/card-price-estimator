@@ -205,8 +205,7 @@ if df_all is not None and not df_all.empty:
 # 6. Footer Disclaimer
 st.caption(
     """
-    ---
-    **Disclaimer & Notice**  
+**Disclaimer & Notice**  
 - **Personal Use Only:** This app is a personal project created solely for personal use. Please do not submit requests for additional cards, sets, or features.  
 - **Price Accuracy & Estimates:** Prices displayed are automated snapshots calculated at the time of daily data retrieval. They represent rough market estimates and should **not** be taken as exact trade values or financial advice. Always verify active listings directly on official platforms (e.g., Cardmarket, TCGplayer) before buying or trading.  
 - **Intellectual Property:** Pokémon and Pokémon character names, logos, and card imagery are trademarks and copyrights of Nintendo, Creatures Inc., GAME FREAK, and The Pokémon Company.  
